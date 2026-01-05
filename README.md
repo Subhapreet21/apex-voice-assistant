@@ -18,7 +18,13 @@ A powerful, privacy-focused voice assistant designed to run locally on your mach
     *   **Tools**: Calculator, Camera, Settings, Task Manager.
 *   **🌐 Online Query Fallback**: Seamlessly switches to online mode for general knowledge queries (via web scraping) when offline commands aren't recognized.
 *   **🛠 Extensible Skill System**: Easily add custom commands and triggers via a simple `skills.json` configuration file.
-*   **🎨 Application Dashboard**: A modern JavaFX-based user interface for visual feedback and status monitoring.
+*   **🎨 Dashboard Widgets**: A suite of interactive widgets for real-time monitoring and productivity:
+    *   **Weather**: Live temperature and conditions (auto-detected location or default).
+    *   **System Status**: Real-time CPU and RAM usage visualization.
+    *   **Storage Monitor**: Visual progress bars for all connected disk drives.
+    *   **Live News**: A scrolling ticker of the latest technology news headlines.
+    *   **Quick Launch**: One-click access to tools like VS Code, Terminal, and Settings.
+    *   **Custom Timer**: A built-in countdown timer with pause/reset functionality.
 
 ## 🛠 Tech Stack
 
